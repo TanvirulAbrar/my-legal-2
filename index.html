@@ -20,8 +20,6 @@
         display: flex;
       }
       .red {
-        width: 100px;
-        height: 100px;
         background-color: red;
       }
       .blue {
@@ -37,11 +35,20 @@
         font-weight: bold;
         color: aliceblue;
       }
+      button:hover {
+        border: none;
+        font-size: large;
+        font-weight: bold;
+        color: aliceblue;
+      }
       .link ul {
         align-content: center;
       }
       .justify-space {
         justify-content: space-between;
+      }
+      .justify-center {
+        justify-content: center;
       }
       .p-30 {
         padding: 30px;
@@ -97,6 +104,35 @@
         text-align: center;
         border-right: 2px solid #e7e7e7;
         border-bottom: 2px solid #e7e7e7;
+      }
+      .blur {
+        background: #000000c4;
+        height: 100%;
+        width: 100%;
+      }
+      .align-center {
+        align-content: center;
+        text-align: center;
+        padding: auto;
+        align-items: center;
+      }
+      .bg-white-card {
+        background: white;
+        height: 3px;
+        width: 100px;
+        margin: 10px;
+      }
+
+      .faq i {
+        font-size: 1rem;
+      }
+      .placeholder-size-1::placeholder {
+        /* 16px */
+        font-size: 1rem;
+        padding: 28px;
+      }
+      .footer :hover {
+        background: #ffffff;
       }
     </style>
   </head>
@@ -226,5 +262,218 @@
         </div>
       </div>
     </div>
+    <!-- What Our Client Say -->
+    <section class="banner">
+      <!-- blur -->
+      <div class="blur text-white flex justify-space align-center">
+        <!-- arrow -->
+        <div class=""><i class="fa-solid fa-angle-left"></i></div>
+        <div class="">
+          <img src="./images/Ellipse 1.png" class="" alt="" />
+          <h1>Awlad Hossain</h1>
+          <h3>uxi designer</h3>
+          <p class="" style="max-width: 600px">
+            Contrary to popular belief, Lorem Ipsum is not simply random text.
+            It has roots in a piece of classical Latin literature from 45 BC,
+            making it over 2000 years old. Richard McClintock, a Latin professor
+            at Hampden-Sydney College in Virginia, looked up one of the more
+            obscure Latin words, consectetur.
+          </p>
+          <div class="flex justify-center">
+            <div class="bg-white-card"></div>
+            <div class="bg-white-card"></div>
+            <div class="bg-white-card"></div>
+          </div>
+        </div>
+        <!-- arrow -->
+        <div class=""><i class="fa-solid fa-chevron-right"></i></div>
+      </div>
+    </section>
+    <!-- faq -->
+    <section
+      class="flex"
+      style="margin: 10rem auto; width: 1000px; height: fit-content"
+    >
+      <div class="faq" style="display: flex; flex-direction: column; gap: 1rem">
+        <div class="p-18 rounded-8 flex" style="background: #f3f3f3">
+          <div class="red">
+            <h1>Lorem ipsum, dolor sit</h1>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque
+              possimus tempora molestias saepe quos reiciendis nostrum
+            </p>
+          </div>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="p-18 rounded-8" style="background: #f3f3f3">
+          <h1 class="flex justify-space">
+            Lorem ipsum, dolor sit <i class="fa-solid fa-plus"></i>
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque
+            possimus tempora molestias saepe quos reiciendis nostrum
+          </p>
+        </div>
+        <div class="p-18 rounded-8" style="background: #f3f3f3">
+          <h1>Lorem ipsum, dolor sit <i class="fa-solid fa-plus"></i></h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque
+            possimus tempora molestias saepe quos reiciendis nostrum
+          </p>
+        </div>
+        <div class="p-18 rounded-8" style="background: #f3f3f3">
+          <h1>Lorem ipsum, dolor sit <i class="fa-solid fa-plus"></i></h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque
+            possimus tempora molestias saepe quos reiciendis nostrum
+          </p>
+        </div>
+      </div>
+      <div class=""><img src="./images/faq.png" alt="" /></div>
+    </section>
+    <!-- input -->
+    <section
+      class="flex"
+      style="
+        width: 1100px;
+        height: 550px;
+        margin: auto;
+
+        gap: 30px;
+      "
+    >
+      <!-- left -->
+      <div
+        class=""
+        style="
+          width: 50%;
+          height: 100%;
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          /* gap: 16px; */
+        "
+      >
+        <!-- 1 -->
+        <div
+          class="yellow"
+          style="
+            background-color: #f3f3f3;
+            border-right: 1px solid #656565;
+            border-bottom: 1px solid #656565;
+          "
+        ></div>
+        <div
+          class="yellow"
+          style="
+            background-color: #f3f3f3;
+            /* border-right: 1px solid #656565; */
+            border-bottom: 1px solid #656565;
+          "
+        ></div>
+        <div
+          class="yellow"
+          style="
+            background-color: #f3f3f3;
+            border-right: 1px solid #656565;
+            border-bottom: 1px solid #656565;
+          "
+        ></div>
+        <div
+          class="yellow"
+          style="
+            background-color: #f3f3f3;
+            /* border-right: 1px solid #656565; */
+            border-bottom: 1px solid #656565;
+          "
+        ></div>
+      </div>
+      <div style="width: 50%; height: 100%; font-size: 16px">
+        <input
+          type="text"
+          class="rounded-8 placeholder-size-1"
+          style="width: 100%; height: 70px; background: #f3f3f3; border: none"
+          name=""
+          id=""
+          placeholder="your name"
+        />
+        <input
+          type="text"
+          class="rounded-8 placeholder-size-1"
+          style="width: 100%; height: 70px; background: #f3f3f3; border: none"
+          name=""
+          id=""
+          placeholder="your email"
+        />
+        <input
+          type="text"
+          class="rounded-8 placeholder-size-1"
+          style="width: 100%; height: 70px; background: #f3f3f3; border: none"
+          name=""
+          id=""
+          placeholder="Subject"
+        />
+        <input
+          type="text"
+          class="rounded-8 placeholder-size-1"
+          style="width: 100%; height: 70px; background: #f3f3f3; border: none"
+          name=""
+          id=""
+          placeholder="your massage"
+        />
+      </div>
+    </section>
+    <footer
+      class="flex footer justify-center poppins"
+      style="
+        background-color: black;
+        height: 500px;
+        margin-top: 50px;
+        gap: 50px;
+        padding-top: 100px;
+        color: white;
+      "
+    >
+      <div class="" style="width: 200px">
+        <h1><img src="./images/logo.png" alt="" /></h1>
+        <p>
+          There are many variations of passages of Lorem Ipsum available, but
+          the majority have suffered alteration in some form, by injected
+          humour.
+        </p>
+      </div>
+      <div class="">
+        <h1>sdjffsdf</h1>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+      </div>
+      <div class="">
+        <h1>sdjffsdf</h1>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+      </div>
+      <div class="">
+        <h1>sdjffsdf</h1>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p>dfsddfsdf</p>
+        <p class="flex">
+          <input
+            type="text"
+            class="rounded-8 placeholder-size-1"
+            style="width: 100%; height: 70px; background: #f3f3f3; border: none"
+            name=""
+            id=""
+            placeholder="your name"
+          />
+          <button style="background: none">
+            <img style="" src="./images/Group 42.png" alt="" />
+          </button>
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
